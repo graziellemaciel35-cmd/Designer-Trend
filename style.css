@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background: #e6f0fa;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    display: flex;
+    gap: 40px;
+}
+
+.button{
+    width: 250px;
+    height: 70px;
+    border-radius: 50px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-size: 25px;
+    color: #6a9bd8;
+    background: #e6f0fa;
+
+    box-shadow: 
+        -6px -6px 12px rgba(255,255,255,0.9),
+         6px  6px 12px rgba(0,0,0,0.15);
+
+    transition: 0.2s;
+}
+
+.button.active{
+    font-size: 24px;
+    box-shadow: 
+        inset -6px -6px 12px rgba(255,255,255,0.8),
+        inset  6px  6px 12px rgba(0,0,0,0.2);
+}
